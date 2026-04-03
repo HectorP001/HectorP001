@@ -1,8 +1,6 @@
 # Hector Paulman
 
-IT Security student at TUC Yrkeshögskola, graduating 2027. Background as a site manager in the construction industry — which means I'm used to managing complex systems, troubleshooting under pressure, and taking ownership of the full picture. Now applying that same mindset to IT security.
-
-I learn by building things. Most of what I do ends up here on GitHub.
+IT Security student at TUC Yrkeshögskola, graduating 2027. I come from a non-traditional background which has given me a pratical approach to preblem-solving and appreciation for how systems, technical or otherwise, fit togheter. I learn by building things. Most of what I do ends up here on GitHub.
 
 ---
 
